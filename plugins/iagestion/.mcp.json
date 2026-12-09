@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "iagestion": {
+      "type": "http",
+      "url": "https://app.iagestion.com.ar/api/mcp"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "opticagestion": {
+      "type": "http",
+      "url": "https://app.opticagestion.com.ar/api/mcp"
+    }
+  }
+}

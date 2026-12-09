@@ -1,0 +1,19 @@
+{
+  "name": "iagestion",
+  "version": "1.0.0",
+  "description": "Conecta Claude con IA Gestión (gestión, contabilidad y webs): consultá el negocio y prepará acciones que aprobás en el panel.",
+  "author": {
+    "name": "IA Gestión",
+    "email": "soporte@iagestion.com.ar",
+    "url": "https://iagestion.com.ar"
+  },
+  "homepage": "https://iagestion.com.ar/ia-asistida",
+  "repository": "https://github.com/e-burgos/iagestion-claude-plugins",
+  "license": "MIT",
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://iagestion.com.ar/ia-asistida",
+  "supportUrl": "https://wa.me/5491126790610",
+  "privacyPolicyUrl": "https://iagestion.com.ar/privacidad",
+  "termsOfServiceUrl": "https://iagestion.com.ar/terminos",
+  "keywords": ["mcp", "gestion", "contabilidad", "iagestion"]
+}

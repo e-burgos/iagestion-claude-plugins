@@ -1,0 +1,32 @@
+{
+  "name": "centro-ia",
+  "owner": {
+    "name": "IA Gestión",
+    "email": "soporte@iagestion.com.ar",
+    "url": "https://iagestion.com.ar"
+  },
+  "metadata": {
+    "description": "Plugins para conectar Claude con Óptica Gestión e IA Gestión.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "opticagestion",
+      "displayName": "Óptica Gestión",
+      "source": "./plugins/opticagestion",
+      "description": "Conecta Claude con Óptica Gestión (ópticas) y trae las tareas típicas listas.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "tags": ["mcp", "opticas", "gestion"]
+    },
+    {
+      "name": "iagestion",
+      "displayName": "IA Gestión",
+      "source": "./plugins/iagestion",
+      "description": "Conecta Claude con IA Gestión (gestión, contabilidad y webs) y trae las tareas típicas listas.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "tags": ["mcp", "gestion", "contabilidad"]
+    }
+  ]
+}
