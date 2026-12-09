@@ -6,27 +6,18 @@
     "url": "https://iagestion.com.ar"
   },
   "metadata": {
-    "description": "Plugins para conectar Claude con Óptica Gestión e IA Gestión.",
-    "version": "1.0.0"
+    "description": "Plugin para conectar Claude con IA Gestión (Óptica, Webs y Contable).",
+    "version": "1.1.0"
   },
   "plugins": [
-    {
-      "name": "opticagestion",
-      "displayName": "Óptica Gestión",
-      "source": "./plugins/opticagestion",
-      "description": "Conecta Claude con Óptica Gestión (ópticas) y trae las tareas típicas listas.",
-      "version": "1.0.0",
-      "category": "productivity",
-      "tags": ["mcp", "opticas", "gestion"]
-    },
     {
       "name": "iagestion",
       "displayName": "IA Gestión",
       "source": "./plugins/iagestion",
-      "description": "Conecta Claude con IA Gestión (gestión, contabilidad y webs) y trae las tareas típicas listas.",
-      "version": "1.0.0",
+      "description": "Conecta Claude con IA Gestión (Óptica, Webs y Contable) y trae las tareas típicas listas.",
+      "version": "1.1.0",
       "category": "productivity",
-      "tags": ["mcp", "gestion", "contabilidad"]
+      "tags": ["mcp", "gestion", "contabilidad", "opticas"]
     }
   ]
 }
