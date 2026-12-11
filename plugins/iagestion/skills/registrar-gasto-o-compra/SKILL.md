@@ -1,6 +1,6 @@
 ---
 name: registrar-gasto-o-compra
-description: Prepara el registro de un gasto o una compra a proveedor en IA Gestión, que queda pendiente hasta que el usuario lo aprueba en el panel. Usala cuando pidan cargar un gasto o una compra.
+description: "Prepara el registro de un gasto o una compra a proveedor en IA Gestión, que queda pendiente hasta que el usuario lo aprueba en el panel. Usala cuando pidan cargar un gasto o una compra."
 ---
 
 # Registrar un gasto o una compra

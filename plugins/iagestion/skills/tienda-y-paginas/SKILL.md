@@ -1,6 +1,6 @@
 ---
 name: tienda-y-paginas
-description: Consulta el estado de la tienda web y las páginas en IA Gestión, y prepara cambios de texto que quedan pendientes de aprobación. Usala cuando hablen de la web o la tienda online.
+description: "Consulta el estado de la tienda web y las páginas en IA Gestión, y prepara cambios de texto que quedan pendientes de aprobación. Usala cuando hablen de la web o la tienda online."
 ---
 
 # Tienda y páginas

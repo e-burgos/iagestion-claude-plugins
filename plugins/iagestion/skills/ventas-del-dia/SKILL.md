@@ -1,6 +1,6 @@
 ---
 name: ventas-del-dia
-description: Resume las ventas del día del comercio en IA Gestión: total, cantidad, canales y últimos movimientos. Usala cuando pregunten cómo viene el día o cuánto se vendió.
+description: "Resume las ventas del día del comercio en IA Gestión: total, cantidad, canales y últimos movimientos. Usala cuando pregunten cómo viene el día o cuánto se vendió."
 ---
 
 # Ventas del día

@@ -1,6 +1,6 @@
 ---
 name: resumen-contable
-description: Arma un resumen contable en IA Gestión: resultados, posición de impuestos, tesorería y deudas. Usala cuando pidan cómo está el negocio en números.
+description: "Arma un resumen contable en IA Gestión: resultados, posición de impuestos, tesorería y deudas. Usala cuando pidan cómo está el negocio en números."
 ---
 
 # Resumen contable

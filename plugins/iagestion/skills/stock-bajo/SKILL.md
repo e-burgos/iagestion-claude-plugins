@@ -1,6 +1,6 @@
 ---
 name: stock-bajo
-description: Lista los productos con stock bajo en IA Gestión y consulta el stock de un producto. Usala cuando pregunten qué hay que reponer.
+description: "Lista los productos con stock bajo en IA Gestión y consulta el stock de un producto. Usala cuando pregunten qué hay que reponer."
 ---
 
 # Stock bajo

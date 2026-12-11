@@ -1,6 +1,6 @@
 ---
 name: emitir-comprobante
-description: Prepara la emisión de una factura o nota de crédito en IA Gestión. Siempre se aprueba en el panel, en dos pasos. Usala cuando pidan facturar.
+description: "Prepara la emisión de una factura o nota de crédito en IA Gestión. Siempre se aprueba en el panel, en dos pasos. Usala cuando pidan facturar."
 ---
 
 # Emitir un comprobante

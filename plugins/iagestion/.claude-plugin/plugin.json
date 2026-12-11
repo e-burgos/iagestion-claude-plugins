@@ -1,6 +1,7 @@
 {
   "name": "iagestion",
-  "version": "1.2.0",
+  "displayName": "IA Gestión",
+  "version": "1.2.1",
   "description": "Conecta Claude con IA Gestión (Óptica, Webs y Contable): consultá el negocio y prepará acciones que aprobás en el panel.",
   "author": {
     "name": "IA Gestión",
@@ -10,10 +11,17 @@
   "homepage": "https://iagestion.com.ar/ia-asistida",
   "repository": "https://github.com/e-burgos/iagestion-claude-plugins",
   "license": "MIT",
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://iagestion.com.ar/ia-asistida",
   "supportUrl": "https://wa.me/5491126790610",
   "privacyPolicyUrl": "https://iagestion.com.ar/privacidad",
   "termsOfServiceUrl": "https://iagestion.com.ar/terminos",
-  "keywords": ["mcp", "gestion", "contabilidad", "opticas", "webs", "iagestion"]
+  "keywords": [
+    "mcp",
+    "gestion",
+    "contabilidad",
+    "opticas",
+    "webs",
+    "iagestion"
+  ]
 }

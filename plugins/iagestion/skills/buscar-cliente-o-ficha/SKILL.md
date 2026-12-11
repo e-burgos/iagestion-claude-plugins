@@ -1,6 +1,6 @@
 ---
 name: buscar-cliente-o-ficha
-description: Busca un cliente en IA Gestión y muestra sus datos y saldo; en ópticas, también sus fichas (recetas) recientes. Usala cuando pidan encontrar un cliente, ver cuánto debe o ver su receta.
+description: "Busca un cliente en IA Gestión y muestra sus datos y saldo; en ópticas, también sus fichas (recetas) recientes. Usala cuando pidan encontrar un cliente, ver cuánto debe o ver su receta."
 ---
 
 # Buscar cliente o ficha
